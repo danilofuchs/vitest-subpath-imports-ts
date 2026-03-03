@@ -1,0 +1,46 @@
+{
+  "extends": "./node_modules/@tsconfig/node24/tsconfig.json",
+
+  "compilerOptions": {
+    "lib": ["ESNext"],
+    "target": "es2024",
+
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+
+    "preserveConstEnums": true,
+
+    "noImplicitAny": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true,
+
+    "useUnknownInCatchVariables": false,
+
+    "rootDir": "./",
+    "outDir": "build",
+
+    "esModuleInterop": true,
+
+    "module": "node20",
+    "moduleResolution": "nodenext",
+
+    "paths": {
+      "~/*": ["./src/*"]
+    }
+  },
+
+  "include": [
+    "src/**/*",
+    "./typings",
+    "test/**/*",
+    "transforms/**/*",
+    "docs/src/**/*",
+    "vitest.config.ts",
+    "eslint.config.js",
+    "prettier-sql.config.js",
+    "__mocks__/**/*",
+    "eslint-rules/**/*"
+  ],
+  "exclude": ["node_modules", "transforms/**/fixtures", "scripts"]
+}
